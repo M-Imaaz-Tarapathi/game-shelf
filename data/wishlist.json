@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-11-28",
+ "exported": "2026-11-29",
  "items": [
   {
    "appid": 2376260,
@@ -43,20 +43,6 @@
    "price": "229.00 AED",
    "original_price": null,
    "discount": 0
-  },
-  {
-   "appid": 2651280,
-   "name": "Marvel's Spider-Man 2",
-   "priority": 0,
-   "added": "2026-06-01",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/6fa28738ef8cde05390d3f0a9b942185b5763cbd/library_600x900_2x.jpg?t=1763569811",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2651280/header.jpg?t=1763569811",
-   "coming_soon": false,
-   "release": "30 Jan 2025",
-   "free": false,
-   "price": "160.13 AED",
-   "original_price": "239.00 AED",
-   "discount": 33
   },
   {
    "appid": 2680010,
@@ -167,6 +153,20 @@
    "release": "29 Oct 2026",
    "free": false,
    "price": "32.75 AED",
+   "original_price": null,
+   "discount": 0
+  },
+  {
+   "appid": 2191280,
+   "name": "Gurei",
+   "priority": 0,
+   "added": "2026-11-29",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191280/library_600x900_2x.jpg?t=1785534334",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2191280/3a9cea23de58ed383a0973caf6472bdbd3235780/header.jpg?t=1785534334",
+   "coming_soon": false,
+   "release": "22 Jul 2026",
+   "free": false,
+   "price": "34.99 AED",
    "original_price": null,
    "discount": 0
   }

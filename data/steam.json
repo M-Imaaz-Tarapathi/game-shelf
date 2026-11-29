@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-11-28",
+ "exported": "2026-11-29",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -393,6 +393,12 @@
    "last_played": "2023-12-28"
   },
   {
+   "name": "Voidwrought",
+   "appid": 2014550,
+   "hours": 2.7,
+   "last_played": "2026-11-28"
+  },
+  {
    "name": "Assassin's Creed Rogue",
    "appid": 311560,
    "hours": 2.6,
@@ -439,12 +445,6 @@
    "appid": 286570,
    "hours": 1.7,
    "last_played": "2024-07-24"
-  },
-  {
-   "name": "Voidwrought",
-   "appid": 2014550,
-   "hours": 1.6,
-   "last_played": "2026-11-22"
   },
   {
    "name": "Battlerite",
@@ -573,6 +573,12 @@
    "last_played": "2026-11-14"
   },
   {
+   "name": "Another Crab's Treasure",
+   "appid": 1887840,
+   "hours": 0.0,
+   "last_played": null
+  },
+  {
    "name": "Assassin's Creed Origins",
    "appid": 582160,
    "hours": 0.0,
@@ -603,6 +609,12 @@
    "last_played": null
   },
   {
+   "name": "Marvel's Spider-Man 2",
+   "appid": 2651280,
+   "hours": 0.0,
+   "last_played": null
+  },
+  {
    "name": "Middle-earth™: Shadow of War™",
    "appid": 356190,
    "hours": 0.0,
@@ -611,6 +623,12 @@
   {
    "name": "Moonrise Fall",
    "appid": 1035110,
+   "hours": 0.0,
+   "last_played": null
+  },
+  {
+   "name": "Mortal Kombat 1",
+   "appid": 1971870,
    "hours": 0.0,
    "last_played": null
   },
