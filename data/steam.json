@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-11-29",
+ "exported": "2026-11-30",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -339,6 +339,12 @@
    "last_played": "2024-06-27"
   },
   {
+   "name": "Voidwrought",
+   "appid": 2014550,
+   "hours": 4.0,
+   "last_played": "2026-11-29"
+  },
+  {
    "name": "Dead by Daylight",
    "appid": 381210,
    "hours": 3.8,
@@ -391,12 +397,6 @@
    "appid": 582500,
    "hours": 2.9,
    "last_played": "2023-12-28"
-  },
-  {
-   "name": "Voidwrought",
-   "appid": 2014550,
-   "hours": 2.7,
-   "last_played": "2026-11-28"
   },
   {
    "name": "Assassin's Creed Rogue",
