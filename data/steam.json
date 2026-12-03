@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-01",
+ "exported": "2026-12-03",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -11,8 +11,8 @@
   {
    "name": "Balatro",
    "appid": 2379780,
-   "hours": 275.1,
-   "last_played": "2026-11-30"
+   "hours": 275.6,
+   "last_played": "2026-12-02"
   },
   {
    "name": "ELDEN RING",
@@ -273,6 +273,12 @@
    "last_played": "2020-10-18"
   },
   {
+   "name": "Marvel's Spider-Man 2",
+   "appid": 2651280,
+   "hours": 7.5,
+   "last_played": "2026-12-01"
+  },
+  {
    "name": "Her Story",
    "appid": 368370,
    "hours": 7.3,
@@ -343,12 +349,6 @@
    "appid": 2014550,
    "hours": 4.2,
    "last_played": "2026-11-30"
-  },
-  {
-   "name": "Marvel's Spider-Man 2",
-   "appid": 2651280,
-   "hours": 4.0,
-   "last_played": "2026-12-01"
   },
   {
    "name": "Dead by Daylight",
