@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-03",
+ "exported": "2026-12-04",
  "items": [
   {
    "appid": 2376260,
@@ -96,9 +96,9 @@
    "coming_soon": false,
    "release": "24 Apr 2025",
    "free": false,
-   "price": "191.47 AED",
-   "original_price": "228.60 AED",
-   "discount": 16
+   "price": "191.20 AED",
+   "original_price": "239.00 AED",
+   "discount": 20
   },
   {
    "appid": 2060160,
@@ -138,9 +138,9 @@
    "coming_soon": false,
    "release": "8 Aug 2024",
    "free": false,
-   "price": "114.99 AED",
-   "original_price": null,
-   "discount": 0
+   "price": "45.99 AED",
+   "original_price": "114.99 AED",
+   "discount": 60
   },
   {
    "appid": 5072430,

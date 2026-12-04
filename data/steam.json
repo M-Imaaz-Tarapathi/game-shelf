@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-03",
+ "exported": "2026-12-04",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -225,6 +225,12 @@
    "last_played": "2024-02-17"
   },
   {
+   "name": "Marvel's Spider-Man 2",
+   "appid": 2651280,
+   "hours": 8.8,
+   "last_played": "2026-12-03"
+  },
+  {
    "name": "ELDEN RING NIGHTREIGN",
    "appid": 2622380,
    "hours": 8.6,
@@ -271,12 +277,6 @@
    "appid": 945360,
    "hours": 7.6,
    "last_played": "2020-10-18"
-  },
-  {
-   "name": "Marvel's Spider-Man 2",
-   "appid": 2651280,
-   "hours": 7.5,
-   "last_played": "2026-12-01"
   },
   {
    "name": "Her Story",
