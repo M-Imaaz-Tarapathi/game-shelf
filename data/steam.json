@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-06",
+ "exported": "2026-12-07",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -117,6 +117,12 @@
    "last_played": "2021-01-09"
   },
   {
+   "name": "Marvel's Spider-Man 2",
+   "appid": 2651280,
+   "hours": 25.4,
+   "last_played": "2026-12-07"
+  },
+  {
    "name": "Need for Speed™",
    "appid": 1262540,
    "hours": 23.7,
@@ -163,12 +169,6 @@
    "appid": 409710,
    "hours": 16.4,
    "last_played": "2024-02-28"
-  },
-  {
-   "name": "Marvel's Spider-Man 2",
-   "appid": 2651280,
-   "hours": 15.6,
-   "last_played": "2026-12-06"
   },
   {
    "name": "Moonscars",
