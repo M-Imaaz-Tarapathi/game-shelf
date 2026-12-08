@@ -391,7 +391,7 @@
   {
    "id": "g046",
    "title": "Inside",
-   "hours": 3,
+   "hours": 3.6,
    "rank": 46,
    "order": 46,
    "finished": null,
@@ -459,7 +459,7 @@
   {
    "id": "g054",
    "title": "The Mortuary Assistant",
-   "hours": 3,
+   "hours": 2.3,
    "rank": null,
    "order": 54,
    "finished": null,
@@ -485,7 +485,7 @@
   {
    "id": "g057",
    "title": "Code Vein",
-   "hours": 30,
+   "hours": 29.2,
    "rank": null,
    "order": 57,
    "finished": null,
@@ -619,7 +619,7 @@
   {
    "id": "gmwqmza3f",
    "title": "Constance",
-   "hours": 7.1,
+   "hours": 8.2,
    "rank": null,
    "order": 72,
    "finished": null,
