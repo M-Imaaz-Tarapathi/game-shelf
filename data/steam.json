@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-09",
+ "exported": "2026-12-10",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -299,7 +299,7 @@
   {
    "name": "Resident Evil 4",
    "appid": 2050650,
-   "hours": 5.8,
+   "hours": 6.4,
    "last_played": "2026-12-09"
   },
   {
