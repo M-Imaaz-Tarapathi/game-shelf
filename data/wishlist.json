@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-10",
+ "exported": "2026-12-11",
  "items": [
   {
    "appid": 2376260,
@@ -26,9 +26,9 @@
    "coming_soon": false,
    "release": "24 Aug 2023",
    "free": false,
-   "price": "249.00 AED",
-   "original_price": null,
-   "discount": 0
+   "price": "124.50 AED",
+   "original_price": "249.00 AED",
+   "discount": 50
   },
   {
    "appid": 2358720,

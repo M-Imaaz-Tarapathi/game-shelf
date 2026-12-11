@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-10",
+ "exported": "2026-12-11",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -165,7 +165,7 @@
    "last_played": "2024-11-24"
   },
   {
-   "name": "BioShock Remastered",
+   "name": "BioShock: Legacy Edition",
    "appid": 409710,
    "hours": 16.4,
    "last_played": "2024-02-28"
@@ -201,7 +201,7 @@
    "last_played": "2026-07-21"
   },
   {
-   "name": "BioShock 2 Remastered",
+   "name": "BioShock 2: Legacy Edition",
    "appid": 409720,
    "hours": 11.9,
    "last_played": "2025-03-11"
@@ -465,7 +465,7 @@
    "last_played": "2025-01-29"
   },
   {
-   "name": "BioShock Infinite",
+   "name": "BioShock Infinite: Legacy Edition",
    "appid": 8870,
    "hours": 1.3,
    "last_played": "2025-06-08"
