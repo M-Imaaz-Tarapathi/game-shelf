@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-11",
+ "exported": "2026-12-12",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -23,8 +23,8 @@
   {
    "name": "Hollow Knight: Silksong",
    "appid": 1030300,
-   "hours": 103.8,
-   "last_played": "2026-08-02"
+   "hours": 105.5,
+   "last_played": "2026-12-12"
   },
   {
    "name": "DARK SOULS™ II: Scholar of the First Sin",
