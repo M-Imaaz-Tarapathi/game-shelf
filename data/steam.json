@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-13",
+ "exported": "2026-12-14",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -219,6 +219,12 @@
    "last_played": "2024-07-15"
   },
   {
+   "name": "Resident Evil 4",
+   "appid": 2050650,
+   "hours": 11.1,
+   "last_played": "2026-12-14"
+  },
+  {
    "name": "GRIME",
    "appid": 1123050,
    "hours": 9.7,
@@ -229,12 +235,6 @@
    "appid": 1132910,
    "hours": 9.6,
    "last_played": "2024-02-17"
-  },
-  {
-   "name": "Resident Evil 4",
-   "appid": 2050650,
-   "hours": 9.5,
-   "last_played": "2026-12-13"
   },
   {
    "name": "ELDEN RING NIGHTREIGN",
