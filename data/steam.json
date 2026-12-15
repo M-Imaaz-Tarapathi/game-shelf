@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-14",
+ "exported": "2026-12-15",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -171,6 +171,12 @@
    "last_played": "2024-02-28"
   },
   {
+   "name": "Resident Evil 4",
+   "appid": 2050650,
+   "hours": 15.9,
+   "last_played": "2026-12-15"
+  },
+  {
    "name": "Moonscars",
    "appid": 1374970,
    "hours": 15.2,
@@ -217,12 +223,6 @@
    "appid": 203160,
    "hours": 11.4,
    "last_played": "2024-07-15"
-  },
-  {
-   "name": "Resident Evil 4",
-   "appid": 2050650,
-   "hours": 11.1,
-   "last_played": "2026-12-14"
   },
   {
    "name": "GRIME",
