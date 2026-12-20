@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-19",
+ "exported": "2026-12-20",
  "items": [
   {
    "appid": 2376260,
@@ -105,8 +105,8 @@
    "name": "The Farmer Was Replaced",
    "priority": 0,
    "added": "2026-09-19",
-   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060160/38c93c24063cd8e547b3f0449730da2c73601ffe/library_capsule_2x.jpg?t=1797527305",
-   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060160/ac43238b310211b52d11438edab9ba4cd6affced/header_alt_assets_2.jpg?t=1797527305",
+   "cover": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060160/38c93c24063cd8e547b3f0449730da2c73601ffe/library_capsule_2x.jpg?t=1797672570",
+   "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2060160/ac43238b310211b52d11438edab9ba4cd6affced/header_alt_assets_2.jpg?t=1797672570",
    "coming_soon": false,
    "release": "10 Oct 2025",
    "free": false,
