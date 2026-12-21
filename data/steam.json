@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-20",
+ "exported": "2026-12-21",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -147,10 +147,22 @@
    "last_played": "2023-10-06"
   },
   {
+   "name": "Resident Evil 4",
+   "appid": 2050650,
+   "hours": 20.3,
+   "last_played": "2026-12-20"
+  },
+  {
    "name": "Skul: The Hero Slayer",
    "appid": 1147560,
    "hours": 18.3,
    "last_played": "2024-01-04"
+  },
+  {
+   "name": "Batman: Arkham Asylum GOTY Edition",
+   "appid": 35140,
+   "hours": 17.1,
+   "last_played": "2026-12-20"
   },
   {
    "name": "Shadow of the Tomb Raider",
@@ -159,22 +171,10 @@
    "last_played": "2026-06-10"
   },
   {
-   "name": "Batman: Arkham Asylum GOTY Edition",
-   "appid": 35140,
-   "hours": 16.6,
-   "last_played": "2024-11-24"
-  },
-  {
    "name": "BioShock Remastered",
    "appid": 409710,
    "hours": 16.4,
    "last_played": "2024-02-28"
-  },
-  {
-   "name": "Resident Evil 4",
-   "appid": 2050650,
-   "hours": 15.9,
-   "last_played": "2026-12-15"
   },
   {
    "name": "Moonscars",
