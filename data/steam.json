@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-21",
+ "exported": "2026-12-22",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -123,6 +123,12 @@
    "last_played": "2021-01-09"
   },
   {
+   "name": "Resident Evil 4",
+   "appid": 2050650,
+   "hours": 25.2,
+   "last_played": "2026-12-22"
+  },
+  {
    "name": "Need for Speed™",
    "appid": 1262540,
    "hours": 23.7,
@@ -145,12 +151,6 @@
    "appid": 337000,
    "hours": 20.9,
    "last_played": "2023-10-06"
-  },
-  {
-   "name": "Resident Evil 4",
-   "appid": 2050650,
-   "hours": 20.3,
-   "last_played": "2026-12-20"
   },
   {
    "name": "Skul: The Hero Slayer",
