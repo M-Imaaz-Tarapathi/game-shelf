@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-22",
+ "exported": "2026-12-23",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -111,6 +111,12 @@
    "last_played": "2023-10-09"
   },
   {
+   "name": "Resident Evil 4",
+   "appid": 2050650,
+   "hours": 28.3,
+   "last_played": "2026-12-22"
+  },
+  {
    "name": "Marvel's Spider-Man 2",
    "appid": 2651280,
    "hours": 26.9,
@@ -121,12 +127,6 @@
    "appid": 617290,
    "hours": 25.7,
    "last_played": "2021-01-09"
-  },
-  {
-   "name": "Resident Evil 4",
-   "appid": 2050650,
-   "hours": 25.2,
-   "last_played": "2026-12-22"
   },
   {
    "name": "Need for Speed™",
@@ -481,6 +481,12 @@
    "appid": 863550,
    "hours": 1.1,
    "last_played": "2025-11-06"
+  },
+  {
+   "name": "007 First Light Free Starter Pack",
+   "appid": 5283790,
+   "hours": 0.9,
+   "last_played": "2026-12-22"
   },
   {
    "name": "Resident Evil 6",
