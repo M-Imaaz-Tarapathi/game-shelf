@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-28",
+ "exported": "2026-12-29",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -483,12 +483,6 @@
    "last_played": "2025-11-06"
   },
   {
-   "name": "007 First Light Free Starter Pack",
-   "appid": 5283790,
-   "hours": 0.9,
-   "last_played": "2026-12-22"
-  },
-  {
    "name": "Resident Evil 6",
    "appid": 221040,
    "hours": 0.9,
@@ -583,6 +577,12 @@
    "appid": 1283400,
    "hours": 0.1,
    "last_played": "2026-11-14"
+  },
+  {
+   "name": "007 First Light",
+   "appid": 3768760,
+   "hours": 0.0,
+   "last_played": null
   },
   {
    "name": "Assassin's Creed Origins",
