@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-29",
+ "exported": "2026-12-30",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -339,6 +339,12 @@
    "last_played": "2020-07-12"
   },
   {
+   "name": "007 First Light",
+   "appid": 3768760,
+   "hours": 4.5,
+   "last_played": "2026-12-29"
+  },
+  {
    "name": "Fall Guys",
    "appid": 1097150,
    "hours": 4.5,
@@ -577,12 +583,6 @@
    "appid": 1283400,
    "hours": 0.1,
    "last_played": "2026-11-14"
-  },
-  {
-   "name": "007 First Light",
-   "appid": 3768760,
-   "hours": 0.0,
-   "last_played": null
   },
   {
    "name": "Assassin's Creed Origins",
