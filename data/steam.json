@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2026-12-31",
+ "exported": "2027-01-01",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -231,6 +231,12 @@
    "last_played": "2025-03-02"
   },
   {
+   "name": "007 First Light",
+   "appid": 3768760,
+   "hours": 9.6,
+   "last_played": "2026-12-31"
+  },
+  {
    "name": "Itorah",
    "appid": 1132910,
    "hours": 9.6,
@@ -337,12 +343,6 @@
    "appid": 550,
    "hours": 4.6,
    "last_played": "2020-07-12"
-  },
-  {
-   "name": "007 First Light",
-   "appid": 3768760,
-   "hours": 4.5,
-   "last_played": "2026-12-29"
   },
   {
    "name": "Fall Guys",
