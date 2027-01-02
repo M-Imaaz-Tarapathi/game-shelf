@@ -1,6 +1,6 @@
 {
  "source": "steam",
- "exported": "2027-01-01",
+ "exported": "2027-01-02",
  "games": [
   {
    "name": "DARK SOULS™ III",
@@ -201,6 +201,12 @@
    "last_played": "2026-11-12"
   },
   {
+   "name": "007 First Light",
+   "appid": 3768760,
+   "hours": 13.4,
+   "last_played": "2027-01-02"
+  },
+  {
    "name": "Marvel's Spider-Man: Miles Morales",
    "appid": 1817190,
    "hours": 12.1,
@@ -229,12 +235,6 @@
    "appid": 1123050,
    "hours": 9.7,
    "last_played": "2025-03-02"
-  },
-  {
-   "name": "007 First Light",
-   "appid": 3768760,
-   "hours": 9.6,
-   "last_played": "2026-12-31"
   },
   {
    "name": "Itorah",
